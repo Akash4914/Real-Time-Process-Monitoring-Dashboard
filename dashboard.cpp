@@ -1,3 +1,8 @@
+// Real-Time Process Monitoring Dashboard
+// This file handles the GUI logic including charts, tables,
+// and periodic updates using Qt framework.
+
+
 #include "dashboard.h"
 
 #include <QVBoxLayout>
@@ -38,7 +43,7 @@ Dashboard::Dashboard(QWidget* parent)
     layout->addWidget(memView);
 
     // ===== PROCESS TABLE =====
-    table = new QTableWidget();
+// Fetch latest system data    table = new QTableWidget();
     table->setColumnCount(5);
     table->setHorizontalHeaderLabels(
         {"PID", "Name", "State", "CPU (%)", "Memory (MB)"}
@@ -58,8 +63,9 @@ Dashboard::Dashboard(QWidget* parent)
 
 // ===== UPDATE DASHBOARD =====
 void Dashboard::updateDashboard() {
+    // Fetch latest system data
     reader.update();
-
+    // Append CPU and memory values to graph series
     double cpu = reader.getTotalCPUUsage();
     double mem = reader.getMemoryUsage();
 
