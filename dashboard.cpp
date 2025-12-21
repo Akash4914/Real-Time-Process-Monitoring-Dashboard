@@ -1,7 +1,7 @@
 // Real-Time Process Monitoring Dashboard
 // This file handles the GUI logic including charts, tables,
 // and periodic updates using Qt framework.
-
+// Last update: Improved documentation and real-time performance tuning
 
 #include "dashboard.h"
 
